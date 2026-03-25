@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O'zbek Milliy Taomlari</title>
+    <meta name="description" content="O'zbek milliy taomlari: Osh, Somsa, Manti, Lag'mon va Shashlik tayyorlash sirlari va retseptlari.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>
+                <span>MilliyTaom</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Bosh Sahifa</a></li>
+                <li><a href="#about">Biz Haqimizda</a></li>
+                <li><a href="#menu">Menyu</a></li>
+                <li><a href="#gallery">Galereya</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Taom izlash...">
+                <button id="searchBtn"><i class="fa-solid fa-search"></i></button>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars" id="menuIcon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">O'zbek Milliy Taomlari</h1>
+            <p class="fade-in delay-1">Boy tarix va betakror ta'm uyg'unligi</p>
+            <a href="#menu" class="btn fade-in delay-2">Menyuni ko'rish</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">O'zbek oshxonasi haqida</h2>
+            <div class="about-grid">
+                <div class="about-text slide-in-left">
+                    <p>O'zbek milliy oshxonasi ko'p asrlik tarixga ega bo'lib, o'zining turli-tumanligi va betakror ta'mi bilan butun dunyoga mashhur. Go'sht, xamir, sabzavotlar va xushbo'y ziravorlarning mukammal uyg'unligi har bir taomni beqiyos san'at asariga aylantiradi.</p>
+                    <p>Mehmondo'st xalqimizning eng sara taomlari — osh, manti, somsa, lag'mon va shashlik kabi oziq-ovqat durdonalari asrlar davomida shakllanib, avloddan-avlodga o'tib kelmoqda.</p>
+                </div>
+                <div class="about-image slide-in-right">
+                    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1000&auto=format&fit=crop" alt="Piyola va Ziravorlar">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Milliy Taomlar</h2>
+            
+            <div id="noResults" class="no-results hidden">
+                <i class="fa-regular fa-face-frown"></i>
+                <p>Kechirasiz, bunday taom topilmadi.</p>
+            </div>
+
+            <!-- JavaScript orqali to'ldiriladi -->
+            <div class="dishes-grid" id="dishesContainer"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery" style="padding: 100px 0; background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">Galereya</h2>
+            <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                <img src="https://images.unsplash.com/photo-1592119330182-edc2dc19fa2e?q=80&w=500&auto=format&fit=crop" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;" alt="Osh" class="fade-in delay-1">
+                <img src="https://images.unsplash.com/photo-1628191137573-dee64e727614?q=80&w=500&auto=format&fit=crop" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;" alt="Somsa" class="fade-in delay-2">
+                <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=500&auto=format&fit=crop" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;" alt="Manti" class="fade-in delay-1">
+                <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?q=80&w=500&auto=format&fit=crop" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;" alt="Lag'mon" class="fade-in delay-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" style="padding: 100px 0; background-color: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title">Biz bilan Aloqa</h2>
+            <div style="text-align: center; max-width: 600px; margin: 0 auto;" class="slide-in-left">
+                <p style="margin-bottom: 20px; color: var(--text-light); font-size: 1.1rem;">Savollaringiz yoki takliflaringiz bormi? Bizga xabar qoldiring.</p>
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <input type="text" placeholder="Ismingiz" style="padding: 15px; border-radius: 8px; border: 1px solid #ddd; font-family: inherit;">
+                    <input type="email" placeholder="Email manzilingiz" style="padding: 15px; border-radius: 8px; border: 1px solid #ddd; font-family: inherit;">
+                    <textarea placeholder="Xabaringiz" rows="5" style="padding: 15px; border-radius: 8px; border: 1px solid #ddd; font-family: inherit; resize: vertical;"></textarea>
+                    <button class="btn" style="border: none; cursor: pointer; display: inline-block; width: 100%;">Yuborish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Layout -->
+    <div id="recipeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Taom rasmi">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <div class="recipe-section">
+                        <h3>Tayyorlash usuli:</h3>
+                        <p id="modalRecipe"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">MilliyTaom &copy; <span id="year"></span></div>
+            <p>O'zbekistonning eng sara taomlari va retseptlari to'plami</p>
+            <div class="social-links">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-telegram"></i>
+                <i class="fa-brands fa-facebook"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
